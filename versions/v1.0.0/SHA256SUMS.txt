@@ -1,3 +1,2 @@
-﻿# 이계의 숙박부 한국어 패치 v1.0.0 / 2026-11-14
-76542ea9d5f3f6609ec4e96e406ac4e01c780a418fb62d695d563d1db7c84c00  Guestbook_Korean_Patch_v1.0.0.zip
-49c64bbbbff8f3327f4299cfef8976137406341d576a56bc66257627e1c3ef49  Guestbook_Korean_Patch_Manual_v1.0.0.zip
+770fa3d1c17ce84cdb7ec123b5d711bcb2b541965d2600cf808f06f2e84d3584  Guestbook_Korean_Patch_Manual_v1.0.0.zip
+00edffbf954d42e01c7caa8d477d9f27e58bb84610405a1e3b5cdd663813f53d  Guestbook_Korean_Patch_v1.0.0.zip

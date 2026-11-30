@@ -1,2 +1,0 @@
-770fa3d1c17ce84cdb7ec123b5d711bcb2b541965d2600cf808f06f2e84d3584  Guestbook_Korean_Patch_Manual_v1.0.0.zip
-00edffbf954d42e01c7caa8d477d9f27e58bb84610405a1e3b5cdd663813f53d  Guestbook_Korean_Patch_v1.0.0.zip

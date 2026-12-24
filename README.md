@@ -16,8 +16,8 @@ Steam판 **異界ノ宿帳** 비공식 한국어 패치 저장소입니다. 한�
 
 [최신 릴리스](https://github.com/etashi04/Guestbook/releases/latest)에서 다운로드할 수 있습니다.
 
-- `Guestbook_KR_v1.0.1_automatic.zip`: GUI 설치기를 통한 자동 설치·원본 복구
-- `Guestbook_KR_v1.0.1_manual.zip`: 게임 실행 파일이 있는 폴더에 직접 복사
+- `Guestbook_Korean_Patch_v1.0.1.zip`: GUI 설치기를 통한 자동 설치·원본 복구
+- `Guestbook_Korean_Patch_Manual_v1.0.1.zip`: 게임 실행 파일이 있는 폴더에 직접 복사
 - `SHA256SUMS.txt`: 배포 ZIP 무결성 확인용 체크섬
 
 ## 자동 설치
